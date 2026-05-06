@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stol band qilish - Jupyter Kafe</title>
+    <!-- Mavjud CSS fayllaringizni ulab qo'ying -->
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body { padding-top: 50px; background-color: #f9f9f9; }
+        .booking-form { background: #fff; padding: 30px; border-radius: 10px; box-shadow: 0px 0px 20px rgba(0,0,0,0.1); margin-bottom: 50px; }
+        .section-title { margin-bottom: 30px; color: #ce3232; }
+        .form-control { margin-bottom: 15px; border-radius: 5px; }
+        .btn-submit { background: #ce3232; color: white; width: 100%; padding: 10px; border: none; border-radius: 5px; font-weight: bold; }
+        .btn-submit:hover { background: #b02828; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-8 col-md-offset-2 booking-form">
+                <h2 class="text-center section-title">Stol va Taom Buyurtma Qilish</h2>
+                
+                <form action="#" method="post">
+                    <div class="row">
+                        <!-- Shaxsiy ma'lumotlar -->
+                        <div class="col-md-6">
+                            <label>Ismingiz:</label>
+                            <input type="text" class="form-control" placeholder="Ismingizni kiriting" required>
+                        </div>
+                        <div class="col-md-6">
+                            <label>Telefon raqamingiz:</label>
+                            <input type="tel" class="form-control" placeholder="+998 00 000 00 00" required>
+                        </div>
+
+                        <!-- Stol ma'lumotlari -->
+                        <div class="col-md-6">
+                            <label>Necha kishilik stol?</label>
+                            <select class="form-control">
+                                <option>2 kishilik</option>
+                                <option>4 kishilik</option>
+                                <option>6 kishilik</option>
+                                <option>10+ kishilik (Banket)</option>
+                            </select>
+                        </div>
+                        <div class="col-md-6">
+                            <label>Kelish vaqti:</label>
+                            <input type="datetime-local" class="form-control" required>
+                        </div>
+
+                        <hr class="col-md-12">
+
+                        <!-- Taomlar -->
+                        <div class="col-md-12">
+                            <label>Asosiy taomni tanlang:</label>
+                            <select class="form-control" multiple style="height: 100px;">
+                                <option>Osh (Plov)</option>
+                                <option>Qozon kabob</option>
+                                <option>Shashlik (Assorti)</option>
+                                <option>Somsa</option>
+                                <option>Norin</option>
+                            </select>
+                            <small class="text-muted">* Bir nechtasini tanlash uchun Ctrl ni bosib turing</small>
+                        </div>
+
+                        <!-- Ichimliklar -->
+                        <div class="col-md-12" style="margin-top: 15px;">
+                            <label>Ichimliklar va suvlar:</label>
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <input type="checkbox"> Coca-Cola
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="checkbox"> Gazli/Gazsiz suv
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="checkbox"> Ko'k/Qora choy
+                                </div>
+                                <div class="col-md-4">
+                                    <input type="checkbox"> Tabiiy sharbat
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Qo'shimcha istaklar -->
+                        <div class="col-md-12" style="margin-top: 20px;">
+                            <label>Qo'shimcha istaklar (masalan: deraza yonida bo'lsin):</label>
+                            <textarea class="form-control" rows="3" placeholder="Xabaringizni qoldiring..."></textarea>
+                        </div>
+
+                        <div class="col-md-12">
+                            <button type="submit" class="btn-submit">BUYURTMANI TASDIQLASH</button>
+                        </div>
+                    </div>
+                </form>
+                
+                <div class="text-center" style="margin-top: 20px;">
+                    <a href="index.html">← Bosh sahifaga qaytish</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
